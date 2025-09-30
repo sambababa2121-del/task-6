@@ -1,10 +1,6 @@
 # task-6
 
 
-
-Got it 👍
-Here’s a **detailed assignment write-up** on password security (formatted like you’d submit for a GitHub project or report).
-
 ---
 
 # **Assignment: Password Security and Strength Evaluation**
